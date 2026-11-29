@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MSIS Current Students</title>
+<meta name="description" content="Current students in the Master of Science in Information Systems at NYU Courant.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/students.css">
+</head>
+<body>
+
+<header>
+  <div class="cbar">
+    <div class="wrap">
+      <a class="clogo" href="https://cs.nyu.edu/" aria-label="NYU Courant Computer Science home">
+        <span class="mark"><span>NYU</span><i></i><span>COURANT</span></span>
+        <img class="torch" src="assets/images/brand/torch.png" alt="" width="119" height="199">
+        <span class="cs">COMPUTER SCIENCE</span>
+      </a>
+    </div>
+  </div>
+  <div class="cnav">
+    <div class="wrap">
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <nav id="siteNav" aria-label="Department">
+        <ul>
+          <li><a href="https://cs.nyu.edu/">About</a></li>
+          <li><a href="https://cs.nyu.edu/">Research</a></li>
+          <li><a href="https://cs.nyu.edu/">People</a></li>
+          <li><a href="https://cs.nyu.edu/">Undergraduates</a></li>
+          <li><a href="https://cs.nyu.edu/" aria-current="page">Masters</a></li>
+          <li><a href="https://cs.nyu.edu/">Ph.D.</a></li>
+          <li><a href="https://cs.nyu.edu/">Courses</a></li>
+          <li><a href="https://cs.nyu.edu/">Jobs</a></li>
+          <li><button class="srch" type="button" aria-label="Search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.5-4.5"/></svg></button></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+<aside class="side" id="sideMenu" data-page="students" aria-label="MSIS menu"></aside>
+<div class="content">
+<main class="sp-main">
+  <h1 class="sp-title">Current Students</h1>
+  <p class="sp-intro">Meet students currently enrolled in the Master of Science in Information Systems. Select a profile to open it on LinkedIn.</p>
+  <div class="sp-tools">
+    <span class="sp-count" id="spCount"></span>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <select id="spCohort" aria-label="Filter by cohort" style="font:400 .95rem var(--body);padding:9px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg)"><option value="">All cohorts</option></select>
+      <label class="search" for="spSearch">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="spSearch" type="search" placeholder="Search by name" aria-label="Search students">
+      </label>
+    </div>
+  </div>
+  <ul class="sp-grid" id="spGrid"></ul>
+</main>
+</div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4 class="foot-dept">Computer Science Department at New York University</h4>
+        <address>Warren Weaver Hall, Room 305<br>251 Mercer Street<br>New York, NY 10012</address>
+        <p style="margin-top:12px"><a href="https://cs.nyu.edu/">Contact us</a></p>
+      </div>
+      <div><h4>Prospective</h4><ul><li><a href="https://cs.nyu.edu/">MSCS</a></li><li><a href="index.html">MSIS</a></li><li><a href="https://cs.nyu.edu/">MS-DS</a></li><li><a href="https://cs.nyu.edu/">FAQ</a></li></ul></div>
+      <div><h4>Incoming</h4><ul><li><a href="https://cs.nyu.edu/">Checklist</a></li><li><a href="https://cs.nyu.edu/">Orientation</a></li></ul></div>
+      <div><h4>Current students</h4><ul><li><a href="https://cs.nyu.edu/dynamic/masters/current-overview/requirements-for-masters-in-information-systems/">MSIS requirements</a></li><li><a href="https://cs.nyu.edu/dynamic/masters/current-overview/student-advisement/">Student advisement</a></li><li><a href="https://cs.nyu.edu/dynamic/masters/current-overview/registration-information-for-masters-students/">Registration</a></li><li><a href="https://cs.nyu.edu/dynamic/masters/current-overview/ms-internships/">Internships</a></li><li><a href="https://cs.nyu.edu/dynamic/masters/current-overview/policy-rules/">Academic integrity</a></li><li><a href="https://cs.nyu.edu/dynamic/masters/current-overview/forms/">Forms</a></li></ul></div>
+      <div><h4>NYU</h4><ul><li><a href="https://cims.nyu.edu/">Courant Institute</a></li><li><a href="https://gsas.nyu.edu/">GSAS</a></li><li><a href="https://www.stern.nyu.edu/">Stern School of Business</a></li><li><a href="https://www.nyu.edu/">Accessibility</a></li></ul></div>
+    </div>
+    <div class="fbottom">
+      <span>New York University is committed to maintaining an environment that encourages and fosters respect for individual values and appropriate conduct among all persons.</span>
+      <span>NYU Courant Institute of Mathematical Sciences</span>
+    </div>
+  </div>
+</footer>
+
+<div class="draft-flag" aria-hidden="true">Redesign draft</div>
+
+<script src="assets/msis-data.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/students.js"></script>
+</body>
+</html>
